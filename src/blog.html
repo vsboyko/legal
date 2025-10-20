@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+  @@include('html/head.html', {
+    'title': 'Legal — Блог'
+  })
+  <body>
+
+    <div id="root" class="site">
+      <div class="site__inner">
+        <!-- header BEGIN -->
+        @@include('html/components/header-typical.html', {
+          'el': 'site__header'
+        })
+        <!-- header END -->
+        <main role="main" class="site__main">
+          <!-- header-layout BEGIN -->
+          <section class="header-layout">
+            <div class="container header-layout__container">
+              <div class="header-layout__inner">
+                <h1 class="fs-2 header-layout__title">Блог</h1>
+                <picture class="header-layout__bg">
+                  <!--<source
+                    srcset="
+                      images/header-layout-bg.webp 1x,
+                      images/header-layout-bg@2x.webp 2x
+                    " type="image/webp">
+                  <source
+                    srcset="
+                      images/header-layout-bg.jpg 1x,
+                      images/header-layout-bg@2x.jpg 2x
+                    " type="image/jpeg">-->
+                  <img
+                    src="images/header-layout-bg.jpg"
+                    alt="Блог"
+                    width="1280"
+                    height="140">
+                </picture>
+              </div>
+            </div>
+          </section>
+          <!-- header-layout END -->
+          <!-- blog BEGIN -->
+          <section class="blog">
+            <div class="container blog__container">
+              <div class="row blog__row">
+                <div class="row__col--6 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--6 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--4 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--4 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--4 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--3 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--3 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--3 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--3 blog__col">
+                  <article class="blog-card blog__card">
+                    <picture class="blog-card__picture">
+                      <!--<source
+                        srcset="
+                          images/intro-bg.webp 1x,
+                          images/intro-bg@2x.webp 2x
+                        " type="image/webp">
+                      <source
+                        srcset="
+                          images/intro-bg.jpg 1x,
+                          images/intro-bg@2x.jpg 2x
+                        " type="image/jpeg">-->
+                      <img
+                        src="images/intro-bg.jpg"
+                        alt="Михаил Тимофеевич Калашников человек инженер художник"
+                        width="1280"
+                        height="600">
+                    </picture>
+                    <div class="blog-card__content">
+                      <h3 class="blog-card__title">
+                        <a href="article.html" class="blog-card__link">Михаил Тимофеевич Калашников человек инженер художник</a>
+                      </h3>
+                      <div class="u-content blog-card__text">
+                        <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- blog END -->
+        </main>
+        <!-- footer BEGIN -->
+        @@include('html/components/footer.html', {
+          'el': 'site__footer'
+        })
+        <!-- footer END -->
+      </div>
+    </div>
+
+    @@include('html/script.html')
+  </body>
+</html>

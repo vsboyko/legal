@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ru">
+  @@include('html/head.html', {
+    'title': 'Legal'
+  })
+  <body>
+
+    <div id="root" class="site">
+      <div class="site__inner">
+        <!-- header BEGIN -->
+        @@include('html/components/header.html', {
+          'el': 'site__header'
+        })
+        <!-- header END -->
+        <main role="main" class="site__main">
+          <picture class="u-sphere site__sphere">
+            <img
+              src="images/sphere-1.svg"
+              alt=""
+              width="1382"
+              height="1382">
+          </picture>
+          <!-- intro BEGIN -->
+          <section class="intro">
+            <div class="container intro__container">
+              <div class="intro__main">
+                <picture class="intro__bg">
+                  <!--<source
+                    srcset="
+                      images/intro-bg.webp 1x,
+                      images/intro-bg@2x.webp 2x
+                    " type="image/webp">
+                  <source
+                    srcset="
+                      images/intro-bg.jpg 1x,
+                      images/intro-bg@2x.jpg 2x
+                    " type="image/jpeg">-->
+                  <img
+                    src="images/intro-bg.jpg"
+                    alt="Решаем бизнес-задачи на основе опыта и знаний"
+                    width="1280"
+                    height="600">
+                </picture>
+                <div class="intro__content">
+                  <h1 class="intro__title">Решаем бизнес-задачи на основе опыта и знаний</h1>
+                  <h2 class="fs-3 intro__subtitle">надёжно, конфиденциально, профессионально</h2>
+                  <div class="intro__link-router-wrapper">
+                    <a href="#services" class="js-anchor intro__link-router">
+                      <span class="intro__link-router-title">Услуги</span>
+                      <svg class="u-icon intro__link-router-icon">
+                        <use xlink:href="images/icons/icons.svg#arrow-type-1"></use>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+                <div class="intro__btn-wrapper">
+                  <a href="#cta" class="js-anchor btn btn--size-md btn--theme-accent-fill intro__btn">
+                    <span class="btn__inner">
+                      <span class="btn__title">Заказать звонок</span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- intro END -->
+          <!-- about BEGIN -->
+          <section id="about" class="about">
+            <div class="container about__container">
+              <header class="about__header">
+                <h2 class="fs-1 about__title">О нас</h2>
+                <h3 class="fs-4 about__subtitle">BOYARINOVA legal —<br>частная практика в форме адвокатского кабинета</h3>
+                <div class="u-content about__content">
+                  <p>Хорошая теоретическая база, на которую надстроен 10-летний опыт, помогает квалифицированно решать сложные юридические задачи</p>
+                  <p>Сопровождаем бизнес и решаем вопросы в различных отраслях права и законодательства</p>
+                </div>
+              </header>
+            </div>
+          </section>
+          <!-- about END -->
+          <!-- services BEGIN -->
+          <section id="services" class="services">
+            <div class="container services__container">
+              <header class="services__header">
+                <h2 class="wow fadeIn fs-1 services__title" data-wow-delay=".2s">Наши услуги</h2>
+                <div class="wow fadeIn u-content services__content" data-wow-delay=".4s">
+                  <p>Тем, кто ищет адвоката, команду или поддержку штатному юристу. Организациям, индивидуальным предпринимателям, частным лицам.</p>
+                </div>
+              </header>
+              <div class="services__list">
+                <article class="wow fadeIn services-card services__list-card is-show" data-wow-delay=".4s">
+                  <button type="button" class="js-services-card-btn services-card__btn">
+                    <span class="u-title fs-2 services-card__btn-title">Для физических лиц</span>
+                    <span class="services-card__btn-icon">
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#plus"></use>
+                      </svg>
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#minus"></use>
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="services-card__dropdown">
+                    <ul class="row services-card__row">
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </article>
+                <article class="wow fadeIn services-card services__list-card" data-wow-delay=".4s">
+                  <button type="button" class="js-services-card-btn services-card__btn">
+                    <span class="u-title fs-2 services-card__btn-title">Для юридических лиц</span>
+                    <span class="services-card__btn-icon">
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#plus"></use>
+                      </svg>
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#minus"></use>
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="services-card__dropdown">
+                    <ul class="row services-card__row">
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </article>
+                <article class="wow fadeIn services-card services__list-card" data-wow-delay=".4s">
+                  <button type="button" class="js-services-card-btn services-card__btn">
+                    <span class="u-title fs-2 services-card__btn-title">Банкротство</span>
+                    <span class="services-card__btn-icon">
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#plus"></use>
+                      </svg>
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#minus"></use>
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="services-card__dropdown">
+                    <ul class="row services-card__row">
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </article>
+                <article class="wow fadeIn services-card services__list-card" data-wow-delay=".4s">
+                  <button type="button" class="js-services-card-btn services-card__btn">
+                    <span class="u-title fs-2 services-card__btn-title">Недвижимость</span>
+                    <span class="services-card__btn-icon">
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#plus"></use>
+                      </svg>
+                      <svg class="u-icon">
+                        <use xlink:href="images/icons/icons.svg#minus"></use>
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="services-card__dropdown">
+                    <ul class="row services-card__row">
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                      <li class="row__col--6 services-card__col">
+                        <a href="#" class="services-card__link">
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-2"></use>
+                          </svg>
+                          <span>Юридическое сопровождение бизнеса</span>
+                          <svg class="u-icon">
+                            <use xlink:href="images/icons/icons.svg#arrow-type-3"></use>
+                          </svg>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+          <!-- services END -->
+          <!-- cta BEGIN -->
+          <section id="cta" class="cta">
+            <div class="container cta__container">
+              <div class="cta__main">
+                <div class="cta__content">
+                  <h2 class="wow fadeIn cta__title" data-wow-delay=".4s">Тем, кто ищет адвоката, команду или поддержку штатному юристу.</h2>
+                  <h3 class="wow fadeIn fs-4 cta__suptitle" data-wow-delay=".2s">Организациям, индивидуальным предпринимателям и частным лицам</h3>
+                  <picture class="cta__bg">
+                    <!--<source
+                      srcset="
+                        images/cta-bg.webp 1x,
+                        images/cta-bg@2x.webp 2x
+                      " type="image/webp">
+                    <source
+                      srcset="
+                        images/cta-bg.jpg 1x,
+                        images/cta-bg@2x.jpg 2x
+                      " type="image/jpeg">-->
+                    <img
+                      src="images/cta-bg.jpg"
+                      alt="Тем, кто ищет адвоката, команду или поддержку штатному юристу."
+                      width="1280"
+                      height="306">
+                  </picture>
+                </div>
+                <div class="js-form wow fadeIn u-form cta__form" data-wow-delay=".6s">
+                  <p class="u-form__title">Свяжитесь с нами</p>
+                  <input type="text" name="cta_name" id="cta_name" class="u-input u-input--size-sm u-input--theme-grey-outline u-form__input" placeholder="Фамилия имя отчество">
+                  <input type="email" name="cta_email" id="cta_email" class="u-input u-input--size-sm u-input--theme-grey-outline u-form__input" placeholder="Электронная почта">
+                  <input type="text" name="cta_phone" id="cta_phone" class="js-phone-mask u-input u-input--size-sm u-input--theme-grey-outline u-form__input" required placeholder="Номер телефона">
+                  <button type="submit" class="btn btn--size-md btn--theme-accent-fill u-form__btn">
+                    <span class="btn__inner">
+                      <span class="btn__title">Отправить заявку</span>
+                    </span>
+                  </button>
+                  <p class="u-form__description">Качественно оказываем юридические услуги в рабочее время, но для решения действительно чувствительных вопросов всегда на связи.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- cta END -->
+          <!-- roadmap BEGIN -->
+          <section id="roadmap" class="roadmap">
+            <div class="container roadmap__container">
+              <header class="wow fadeIn section-header roadmap__header" data-wow-delay=".2s">
+                <h2 class="section-header__title">Процесс</h2>
+                <svg class="u-icon section-header__icon">
+                  <use xlink:href="images/icons/icons.svg#minus"></use>
+                </svg>
+              </header>
+              <div class="roadmap__content">
+                <div class="roadmap__card-list">
+                  <article class="wow fadeIn roadmap__card" data-wow-delay=".4s">
+                    <h3 class="roadmap__card-title">Оперативное включение</h3>
+                    <div class="u-content roadmap__card-content">
+                      <p>Тем, кто ищет адвоката, команду или поддержку штатному юристу. Организациям, индивидуальным предпринимателям, частным лицам.</p>
+                    </div>
+                  </article>
+                  <article class="wow fadeIn roadmap__card" data-wow-delay=".4s">
+                    <h3 class="roadmap__card-title">Понятная тактика ведения дел</h3>
+                    <div class="u-content roadmap__card-content">
+                      <p>Отвечаем на вопросы «как», «почему» и «а что если». Это может быть отдельным продуктом проверка вашей стратегии, выбранного пути или разработка нового.</p>
+                    </div>
+                  </article>
+                  <article class="wow fadeIn roadmap__card" data-wow-delay=".4s">
+                    <h3 class="roadmap__card-title">Прозрачность</h3>
+                    <div class="u-content roadmap__card-content">
+                      <p>Показываем дорожную карту и информируем о ходе реализации задачи.</p>
+                    </div>
+                  </article>
+                  <article class="wow fadeIn roadmap__card" data-wow-delay=".4s">
+                    <h3 class="roadmap__card-title">Работа на результат</h3>
+                    <div class="u-content roadmap__card-content">
+                      <p>Делаем всё возможное, чтобы быть услышанными судами, госорганами, контрагентами и партнёрами по бизнесу.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <picture class="u-sphere roadmap__sphere">
+                <img
+                  src="images/sphere-2.svg"
+                  alt=""
+                  width="1054"
+                  height="1156">
+              </picture>
+            </div>
+          </section>
+          <!-- roadmap END -->
+          <!-- cases BEGIN -->
+          <section id="cases" class="cases">
+            <div class="container cases__container">
+              <header class="wow fadeIn section-header cases__header" data-wow-delay=".2s">
+                <h2 class="section-header__title">Кейсы</h2>
+                <svg class="u-icon section-header__icon">
+                  <use xlink:href="images/icons/icons.svg#minus"></use>
+                </svg>
+              </header>
+              <div class="wow fadeIn" data-wow-delay=".4s">
+                <div class="js-cases-slider-init swiper cases__slider">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <article class="cases-card cases__slider-card">
+                        <h3 class="cases-card__title">Предбанкротный анализ по покупке бизнеса в сфере торговли</h3>
+                        <div class="u-content cases-card__text">
+                          <p>С привлечением аудиторов была проанализирована деятельность компании за трехлетний период и на текущий момент, в частности задолженность перед контрагентами и перспективы инициирования кем-либо из них процедуры банкротства, достаточности имущества для погашения обязательств. В результате доверитель осознанно принял риски, понимая, с какими сложностями может столкнуться компания, а главное, как их преодолеть, и купил бизнес.</p>
+                        </div>
+                      </article>
+                    </div>
+                    <div class="swiper-slide">
+                      <article class="cases-card cases__slider-card">
+                        <h3 class="cases-card__title">Предотвращение контролируемого банкротства</h3>
+                        <div class="u-content cases-card__text">
+                          <p>Компания столкнулась с ситуацией, когда ее должник, вместо выполнения обязательств, инициировал процедуру банкротства. При этом возникли признаки того, что процесс мог быть взят под контроль самим должником через номинально независимых кредиторов, которые планировали назначить «удобного» арбитражного управляющего. Мы оперативно подключились к делу ещё до вступления судебного решения о признании требований компании в законную силу. Это позволило заблокировать сценарий контролируемого банкротства, обеспечить прозрачность процедуры и защитить интересы клиента. Теперь он может полноценно участвовать в процессе и имеет реальные шансы на возврат долга.</p>
+                        </div>
+                      </article>
+                    </div>
+                    <div class="swiper-slide">
+                      <article class="cases-card cases__slider-card">
+                        <h3 class="cases-card__title">Предотвращение контролируемого банкротства</h3>
+                        <div class="u-content cases-card__text">
+                          <p>Компания столкнулась с ситуацией, когда ее должник, вместо выполнения обязательств, инициировал процедуру банкротства. При этом возникли признаки того, что процесс мог быть взят под контроль самим должником через номинально независимых кредиторов, которые планировали назначить «удобного» арбитражного управляющего. Мы оперативно подключились к делу ещё до вступления судебного решения о признании требований компании в законную силу. Это позволило заблокировать сценарий контролируемого банкротства, обеспечить прозрачность процедуры и защитить интересы клиента. Теперь он может полноценно участвовать в процессе и имеет реальные шансы на возврат долга.</p>
+                        </div>
+                      </article>
+                    </div>
+                    <div class="swiper-slide">
+                      <article class="cases-card cases__slider-card">
+                        <h3 class="cases-card__title">Предотвращение контролируемого банкротства</h3>
+                        <div class="u-content cases-card__text">
+                          <p>Компания столкнулась с ситуацией, когда ее должник, вместо выполнения обязательств, инициировал процедуру банкротства. При этом возникли признаки того, что процесс мог быть взят под контроль самим должником через номинально независимых кредиторов, которые планировали назначить «удобного» арбитражного управляющего. Мы оперативно подключились к делу ещё до вступления судебного решения о признании требований компании в законную силу. Это позволило заблокировать сценарий контролируемого банкротства, обеспечить прозрачность процедуры и защитить интересы клиента. Теперь он может полноценно участвовать в процессе и имеет реальные шансы на возврат долга. на возврат долга.</p>
+                        </div>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <picture class="u-sphere cases__sphere">
+              <img
+                src="images/sphere-3.svg"
+                alt=""
+                width="1138"
+                height="1138">
+            </picture>
+          </section>
+          <!-- cases END -->
+        </main>
+        <!-- footer BEGIN -->
+        @@include('html/components/footer.html', {
+          'el': 'site__footer'
+        })
+        <!-- footer END -->
+      </div>
+    </div>
+
+    @@include('html/script.html')
+  </body>
+</html>

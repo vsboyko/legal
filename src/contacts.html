@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+  @@include('html/head.html', {
+    'title': 'Legal — Контакты'
+  })
+  <body>
+
+    <div id="root" class="site">
+      <div class="site__inner">
+        <!-- header BEGIN -->
+        @@include('html/components/header-typical.html', {
+          'el': 'site__header'
+        })
+        <!-- header END -->
+        <main role="main" class="site__main">
+          <!-- header-layout BEGIN -->
+          <section class="header-layout">
+            <div class="container header-layout__container">
+              <div class="header-layout__inner">
+                <h1 class="fs-2 header-layout__title">Контакты</h1>
+                <picture class="header-layout__bg">
+                  <!--<source
+                    srcset="
+                      images/header-layout-bg.webp 1x,
+                      images/header-layout-bg@2x.webp 2x
+                    " type="image/webp">
+                  <source
+                    srcset="
+                      images/header-layout-bg.jpg 1x,
+                      images/header-layout-bg@2x.jpg 2x
+                    " type="image/jpeg">-->
+                  <img
+                    src="images/header-layout-bg.jpg"
+                    alt="Контакты"
+                    width="1280"
+                    height="140">
+                </picture>
+              </div>
+            </div>
+          </section>
+          <!-- header-layout END -->
+          <!-- contacts-layout BEGIN -->
+          <section class="contacts-layout">
+            <picture class="u-sphere contacts-layout__sphere">
+              <img
+                src="images/sphere-4.svg"
+                alt=""
+                width="1842"
+                height="2018">
+            </picture>
+            <div class="container contacts-layout__container">
+              <h2 class="fs-3 contacts-layout__title">Свяжитесь любым удобным вам способом:</h2>
+              <div class="contacts-layout__list">
+                <div class="contacts-layout__card">
+                  <svg class="u-icon contacts-layout__card-icon">
+                    <use xlink:href="images/icons/icons.svg#phone"></use>
+                  </svg>
+                  <p class="contacts-layout__card-text">
+                    <a href="tel:+79137231642" target="_blank">+7 913 723 16 42</a>
+                  </p>
+                </div>
+                <div class="contacts-layout__card">
+                  <svg class="u-icon contacts-layout__card-icon">
+                    <use xlink:href="images/icons/icons.svg#email"></use>
+                  </svg>
+                  <p class="contacts-layout__card-text">
+                    <a href="mailto:v.boyarinova@inbox.ru" target="_blank">v.boyarinova@inbox.ru</a>
+                  </p>
+                </div>
+                <div class="contacts-layout__card">
+                  <svg class="u-icon contacts-layout__card-icon">
+                    <use xlink:href="images/icons/icons.svg#address"></use>
+                  </svg>
+                  <p class="contacts-layout__card-text">г. Новосибирск, ул. Инженерная, д.&nbsp;7,&nbsp;офис 26</p>
+                </div>
+              </div>
+              <div class="u-content contacts-layout__description">
+                <p><strong>BOYARINOVA legal -<br>частная практика в форме адвокатского кабинета</strong></p>
+                <p>Хорошая теоретическая база, на которую надстроен 10-летний опыт, помогает квалифицированно решать сложные юридические задачи</p>
+                <p>Сопровождаем бизнес и решаем вопросы в различных отраслях права и законодательства</p>
+              </div>
+              <div class="row contacts-layout__row">
+                <div class="row__col--6 contacts-layout__col">
+                  <article class="contacts-user">
+                    <div class="contacts-user__media">
+                      <picture class="contacts-user__avatar">
+                        <!--<source
+                          srcset="
+                            images/contacts-user-1.webp 1x,
+                            images/contacts-user-1@2x.webp 2x
+                          " type="image/webp">
+                        <source
+                          srcset="
+                            images/contacts-user-1.jpg 1x,
+                            images/contacts-user-1@2x.jpg 2x
+                          " type="image/jpeg">-->
+                        <img
+                          src="images/contacts-user-1.jpg"
+                          alt="Имя Фамлия"
+                          width="200"
+                          height="200">
+                      </picture>
+                    </div>
+                    <div class="contacts-user__content">
+                      <h3 class="contacts-user__name">Имя Фамлия</h3>
+                      <p class="contacts-user__position">Должность</p>
+                      <div class="contacts-user__list">
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#phone"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="tel:+79137231642" target="_blank">+7 913 723 16 42</a>
+                          </p>
+                        </div>
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#email"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="mailto:v.boyarinova@inbox.ru" target="_blank">v.boyarinova@inbox.ru</a>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--6 contacts-layout__col">
+                  <article class="contacts-user">
+                    <div class="contacts-user__media">
+                      <picture class="contacts-user__avatar">
+                        <!--<source
+                          srcset="
+                            images/contacts-user-1.webp 1x,
+                            images/contacts-user-1@2x.webp 2x
+                          " type="image/webp">
+                        <source
+                          srcset="
+                            images/contacts-user-1.jpg 1x,
+                            images/contacts-user-1@2x.jpg 2x
+                          " type="image/jpeg">-->
+                        <img
+                          src="images/contacts-user-1.jpg"
+                          alt="Имя Фамлия"
+                          width="200"
+                          height="200">
+                      </picture>
+                    </div>
+                    <div class="contacts-user__content">
+                      <h3 class="contacts-user__name">Имя Фамлия</h3>
+                      <p class="contacts-user__position">Должность</p>
+                      <div class="contacts-user__list">
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#phone"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="tel:+79137231642" target="_blank">+7 913 723 16 42</a>
+                          </p>
+                        </div>
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#email"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="mailto:v.boyarinova@inbox.ru" target="_blank">v.boyarinova@inbox.ru</a>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--6 contacts-layout__col">
+                  <article class="contacts-user">
+                    <div class="contacts-user__media">
+                      <picture class="contacts-user__avatar">
+                        <!--<source
+                          srcset="
+                            images/contacts-user-1.webp 1x,
+                            images/contacts-user-1@2x.webp 2x
+                          " type="image/webp">
+                        <source
+                          srcset="
+                            images/contacts-user-1.jpg 1x,
+                            images/contacts-user-1@2x.jpg 2x
+                          " type="image/jpeg">-->
+                        <img
+                          src="images/contacts-user-1.jpg"
+                          alt="Имя Фамлия"
+                          width="200"
+                          height="200">
+                      </picture>
+                    </div>
+                    <div class="contacts-user__content">
+                      <h3 class="contacts-user__name">Имя Фамлия</h3>
+                      <p class="contacts-user__position">Должность</p>
+                      <div class="contacts-user__list">
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#phone"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="tel:+79137231642" target="_blank">+7 913 723 16 42</a>
+                          </p>
+                        </div>
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#email"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="mailto:v.boyarinova@inbox.ru" target="_blank">v.boyarinova@inbox.ru</a>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="row__col--6 contacts-layout__col">
+                  <article class="contacts-user">
+                    <div class="contacts-user__media">
+                      <picture class="contacts-user__avatar">
+                        <!--<source
+                          srcset="
+                            images/contacts-user-1.webp 1x,
+                            images/contacts-user-1@2x.webp 2x
+                          " type="image/webp">
+                        <source
+                          srcset="
+                            images/contacts-user-1.jpg 1x,
+                            images/contacts-user-1@2x.jpg 2x
+                          " type="image/jpeg">-->
+                        <img
+                          src="images/contacts-user-1.jpg"
+                          alt="Имя Фамлия"
+                          width="200"
+                          height="200">
+                      </picture>
+                    </div>
+                    <div class="contacts-user__content">
+                      <h3 class="contacts-user__name">Имя Фамлия</h3>
+                      <p class="contacts-user__position">Должность</p>
+                      <div class="contacts-user__list">
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#phone"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="tel:+79137231642" target="_blank">+7 913 723 16 42</a>
+                          </p>
+                        </div>
+                        <div class="contacts-user__item">
+                          <svg class="u-icon contacts-user__item-icon">
+                            <use xlink:href="images/icons/icons.svg#email"></use>
+                          </svg>
+                          <p class="contacts-user__item-text">
+                            <a href="mailto:v.boyarinova@inbox.ru" target="_blank">v.boyarinova@inbox.ru</a>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- contacts-layout END -->
+        </main>
+        <!-- footer BEGIN -->
+        @@include('html/components/footer.html', {
+          'el': 'site__footer'
+        })
+        <!-- footer END -->
+      </div>
+    </div>
+
+    @@include('html/script.html')
+  </body>
+</html>

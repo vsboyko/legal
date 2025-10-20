@@ -1,0 +1,58 @@
+.cases {
+  padding: 40rem 0 430rem;
+  position: relative;
+  z-index: 1;
+  @media (max-width: $lg) {
+    padding-bottom: 140rem;
+  }
+  @media (max-width: $sm) {
+    padding: 24rem 0 80rem;
+  }
+  &__container {
+    position: relative;
+    z-index: 2;
+  }
+  &__header {
+    margin-bottom: 54rem;
+    padding-top: 24rem;
+    border-top: 1px solid $fontColor;
+    @media (max-width: $lg) {
+      margin-bottom: 48rem;
+    }
+    @media (max-width: $sm) {
+      padding-top: 48rem;
+    }
+  }
+  &__slider {
+    &.swiper {
+      position: relative;
+      overflow: visible;
+    }
+    .swiper-wrapper {
+      align-items: initial;
+    }
+    .swiper-slide {
+      width: 554rem;
+      height: auto;
+      @media (max-width: $sm) {
+        width: 70vw;
+      }
+    }
+    &-card {
+      height: 100%;
+    }
+  }
+  &__sphere {
+    width: 1138rem;
+    margin: 0 0 -140rem -920rem;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+    animation: 80s spin linear infinite reverse;
+    opacity: .24;
+    @media (max-width: $lg) {
+      margin-left: -720rem;
+    }
+  }
+}

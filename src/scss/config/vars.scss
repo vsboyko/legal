@@ -1,0 +1,105 @@
+$siteResolution: 1px;
+$siteResolutionLg: .13020833333vw;
+$siteResolutionSm: .26666666666vw;
+$mainFont: 'Inter';
+$textFont: 'Montserrat';
+$accentFont: 'Questrial';
+$mainWeight: 400;
+$lineHeight1: 1.1875;
+$lineHeight2: 1.22916666667;
+$lineHeight3: 1.2;
+$lineHeightDefault: $lineHeight1;
+
+$containerWidthMd: 1328rem;
+
+$gap: 6rem;
+$gapFluid: 12rem;
+
+$radiusXs: 6rem;
+$radiusSm: 8rem;
+$radiusSsm: 10rem;
+$radiusSemi: 12rem;
+$radiusMd: 16rem;
+
+$whiteColor: #ffffff;
+$blackColor: #292D32;
+$greyColor: #A5A5A5;
+$greyLightColor: #999B9D;
+$greenColor: #B2C248;
+$greenLightColor: #C3D453;
+$accentColor: $greenColor;
+
+$bgSite: $whiteColor;
+
+$shadowAccent1: 0 0 16px rgba($accentColor, .48);
+$shadowBlack1: 0 0 4px rgba($blackColor, .12);
+$shadowBlack2: 0 12px 80px rgba(0, 0, 0, .12);
+$shadowBlack3: 0 4px 16px rgba(0, 0, 0, .12);
+$shadowBlack4: 0 4px 16px rgba(0, 0, 0, .36);
+
+$fontFamily: $mainFont, Open Sans, sans-serif;
+$textFamily: $textFont, Open Sans, sans-serif;
+$accentFamily: $accentFont, Open Sans, sans-serif;
+$fontColor: $blackColor;
+$fontWeight: $mainWeight;
+
+$transition: all .34s;
+
+$xl: 1340px;
+$xl-mf: $xl + 1;
+
+$lg: 1199px;
+$lg-mf: $lg + 1;
+
+$md: 991px;
+$md-mf: $md + 1;
+
+$sm: 767px;
+$sm-mf: $sm + 1;
+
+$xs: 576px;
+$xs-mf: $xs + 1;
+
+:root {
+  --fs-default: 16rem;
+  --fs-1: 48rem;
+  --fs-2: 36rem;
+  --fs-3: 24rem;
+  --fs-4: 20rem;
+  --fs-5: 18rem;
+  --fs-6: 16rem;
+  --fs-7: 15rem;
+  --fs-8: 14rem;
+  --fs-9: 12rem;
+
+  --gap: 6rem;
+  --gap-: -6rem;
+  --gap-fluid: 12rem;
+  --gap-fluid-: -12rem;
+  --gap-container: calc(2 * var(--gap-fluid));
+  --gap-container-: calc(2 * var(--gap-fluid-));
+
+  --header-height: 112rem;
+
+  --vh: 1vh;
+  @media (max-width: $lg) {
+    --fs-1: 34rem;
+    --fs-2: 26rem;
+    --fs-3: 22rem;
+    --fs-4: 16rem;
+
+    --header-height: 94rem;
+  }
+  @media (max-width: $sm) {
+    --fs-1: 24rem;
+    --fs-2: 20rem;
+    --fs-3: 16rem;
+    --fs-4: 14rem;
+    --fs-5: 16rem;
+
+    --gap-container: 16rem;
+    --gap-container-: -16rem;
+
+    --header-height: 82rem;
+  }
+}

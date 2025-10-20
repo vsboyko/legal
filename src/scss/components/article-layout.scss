@@ -1,0 +1,17 @@
+.article-layout {
+  padding: 24rem 0 186rem;
+  @media (max-width: $sm) {
+    padding-top: 0;
+    padding-bottom: 80rem;
+  }
+  &__container {
+  }
+  &__card {
+    margin-bottom: 48rem;
+    @media (max-width: $sm) {
+      margin-bottom: 24rem;
+    }
+  }
+  &__content {
+  }
+}

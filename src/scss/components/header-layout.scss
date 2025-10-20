@@ -1,0 +1,48 @@
+.header-layout {
+  padding: 24rem 0;
+  color: $whiteColor;
+  @media (max-width: $sm) {
+    padding-top: 0;
+  }
+  &__container {
+  }
+  &__inner {
+    min-height: 140rem;
+    padding: 24rem 48rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: $radiusMd;
+    overflow: hidden;
+    position: relative;
+    z-index: 0;
+    @media (max-width: $lg) {
+      min-height: 80rem;
+      padding: 24rem;
+    }
+    @media (max-width: $sm) {
+      min-height: 60rem;
+      padding: 16rem;
+    }
+  }
+  &__title {
+    margin: 0 24rem 0 0;
+    flex-shrink: 0;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  &__breadcrumbs {
+    margin-left: auto;
+  }
+  &__bg {
+    @extend %img-cover;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    user-select: none;
+    z-index: -1;
+  }
+}

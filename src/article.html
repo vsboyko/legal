@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+  @@include('html/head.html', {
+    'title': 'Legal — Блог — Михаил Тимофеевич Калашников'
+  })
+  <body>
+
+    <div id="root" class="site">
+      <div class="site__inner">
+        <!-- header BEGIN -->
+        @@include('html/components/header-typical.html', {
+          'el': 'site__header'
+        })
+        <!-- header END -->
+        <main role="main" class="site__main">
+          <!-- header-layout BEGIN -->
+          <section class="header-layout">
+            <div class="container header-layout__container">
+              <div class="header-layout__inner">
+                <h1 class="fs-2 header-layout__title">Блог</h1>
+                <nav class="d-sm-none breadcrumbs layout__header-breadcrumbs" aria-label="Breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">
+                  <ol>
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                      <a href="blog.html" itemprop="item">
+                        <span itemprop="name">Блог</span>
+                      </a>
+                      <meta itemprop="position" content="1">
+                    </li>
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" aria-current="page">
+                      <span itemprop="name">Михаил Тимофеевич Калашников</span>
+                      <meta itemprop="position" content="2">
+                    </li>
+                  </ol>
+                </nav>
+                <picture class="header-layout__bg">
+                  <!--<source
+                    srcset="
+                      images/header-layout-bg.webp 1x,
+                      images/header-layout-bg@2x.webp 2x
+                    " type="image/webp">
+                  <source
+                    srcset="
+                      images/header-layout-bg.jpg 1x,
+                      images/header-layout-bg@2x.jpg 2x
+                    " type="image/jpeg">-->
+                  <img
+                    src="images/header-layout-bg.jpg"
+                    alt="Блог"
+                    width="1280"
+                    height="140">
+                </picture>
+              </div>
+            </div>
+          </section>
+          <!-- header-layout END -->
+          <!-- article-layout BEGIN -->
+          <section class="article-layout">
+            <div class="container article-layout__container">
+              <article class="blog-card article-layout__card">
+                <picture class="blog-card__picture blog-card__picture--size-lg">
+                  <!--<source
+                    srcset="
+                      images/intro-bg.webp 1x,
+                      images/intro-bg@2x.webp 2x
+                    " type="image/webp">
+                  <source
+                    srcset="
+                      images/intro-bg.jpg 1x,
+                      images/intro-bg@2x.jpg 2x
+                    " type="image/jpeg">-->
+                  <img
+                    src="images/intro-bg.jpg"
+                    alt="Михаил Тимофеевич Калашников человек инженер художник"
+                    width="1280"
+                    height="600">
+                </picture>
+                <div class="blog-card__content">
+                  <h3 class="blog-card__title">Михаил Тимофеевич Калашников человек инженер художник</h3>
+                  <div class="u-content blog-card__text">
+                    <p>В день защитника Отечества, в 2014 году ушел из жизни человек, инженер, художник. Престало биться сердце выдающего конструктора-оружейника Михаила Тимофеевича Калашникова.</p>
+                  </div>
+                </div>
+              </article>
+              <div class="u-content article-layout__content">
+                <p>With over 18 years of transformative experience in the hospitality industry, I have a proven ability to breathe new life into underperforming hotels. My strategic approach typically delivers astonishing revenue boosts of 40-45% within just nine months of reopening, alongside a 17% rise in average daily rates (ADR) and a remarkable 40% increase in occupancy—all while elevating guest satisfaction.</p>
+                <p>Recognizing the urgent need to reignite the essence of hospitality, I co-founded Mediator, a groundbreaking online hotel management system. Mediator revolutionizes the guest experience with effortless self-check-in and check-out processes, while empowering staff with streamlined operations. This innovative platform equips General Managers with the tools to oversee daily operations effectively, cut labor costs, manage billing seamlessly, and enhance overall operational support.</p>
+                <p>As the first Georgian hotel management software, Mediator is at the forefront of a thrilling transformation in the hotel landscape. I invitete all hotel owners to embrace this exciting opportunity to redefine the future of hospitality together!</p>
+                <p>With over 18 years of transformative experience in the hospitality industry, I have a proven ability to breathe new life into underperforming hotels. My strategic approach typically delivers astonishing revenue boosts of 40-45% within just nine months of reopening, alongside a 17% rise in average daily rates (ADR) and a remarkable 40% increase in occupancy—all while elevating guest satisfaction.</p>
+                <p>Recognizing the urgent need to reignite the essence of hospitality, I co-founded Mediator, a groundbreaking online hotel management system. Mediator revolutionizes the guest experience with effortless self-check-in and check-out processes, while empowering staff with streamlined operations. This innovative platform equips General Managers with the tools to oversee daily operations effectively, cut labor costs, manage billing seamlessly, and enhance overall operational support.</p>
+                <p>As the first Georgian hotel management software, Mediator is at the forefront of a thrilling transformation in the hotel landscape. I invitete all hotel owners to embrace this exciting opportunity to redefine the future of hospitality together!</p>
+                <p>With over 18 years of transformative experience in the hospitality industry, I have a proven ability to breathe new life into underperforming hotels. My strategic approach typically delivers astonishing revenue boosts of 40-45% within just nine months of reopening, alongside a 17% rise in average daily rates (ADR) and a remarkable 40% increase in occupancy—all while elevating guest satisfaction.</p>
+                <p>Recognizing the urgent need to reignite the essence of hospitality, I co-founded Mediator, a groundbreaking online hotel management system. Mediator revolutionizes the guest experience with effortless self-check-in and check-out processes, while empowering staff with streamlined operations. This innovative platform equips General Managers with the tools to oversee daily operations effectively, cut labor costs, manage billing seamlessly, and enhance overall operational support.</p>
+                <p>As the first Georgian hotel management software, Mediator is at the forefront of a thrilling transformation in the hotel landscape. I invitete all hotel owners to embrace this exciting opportunity to redefine the future of hospitality together!</p>
+              </div>
+            </div>
+          </section>
+          <!-- article-layout END -->
+        </main>
+        <!-- footer BEGIN -->
+        @@include('html/components/footer.html', {
+          'el': 'site__footer'
+        })
+        <!-- footer END -->
+      </div>
+    </div>
+
+    @@include('html/script.html')
+  </body>
+</html>

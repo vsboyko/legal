@@ -1,0 +1,58 @@
+.roadmap {
+  padding: 170rem 0 200rem;
+  position: relative;
+  @media (max-width: $lg) {
+    padding: 80rem 0;
+  }
+  @media (max-width: $sm) {
+    padding: 32rem 0 24rem;
+  }
+  &__container {
+  }
+  &__content {
+    max-width: 374rem;
+    @media (max-width: $lg) {
+      max-width: 340rem;
+    }
+  }
+  &__header {
+    margin: 0 0 60rem;
+    @media (max-width: $sm) {
+      margin-bottom: 48rem;
+    }
+  }
+  &__card {
+    &:not(:last-child) {
+      margin-bottom: 74rem;
+      @media (max-width: $lg) {
+        margin-bottom: 48rem;
+      }
+    }
+    &-list {
+    }
+    &-title {
+      margin: 0 0 24rem;
+      text-transform: uppercase;
+    }
+    &-content {
+      color: $greyColor;
+    }
+  }
+  &__sphere {
+    width: 1054rem;
+    margin: 170rem 0 0 340rem;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+    animation: 80s spin linear infinite reverse;
+    z-index: -1;
+    @media (max-width: $lg) {
+      width: 640rem;
+    }
+    @media (max-width: $sm) {
+      width: 540rem;
+      margin: 20rem 0 0 380rem;
+    }
+  }
+}

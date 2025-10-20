@@ -1,0 +1,31 @@
+.services {
+  padding: 26rem 0;
+  @media (max-width: $sm) {
+    padding: 32rem 0 24rem;
+  }
+  &__container {
+  }
+  &__header {
+    max-width: 730rem;
+    margin-bottom: 92rem;
+    @media (max-width: $sm) {
+      max-width: 100%;
+      margin-bottom: 40rem;
+    }
+  }
+  &__title {
+    margin: 0 0 27rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    @media (max-width: $sm) {
+      margin-bottom: 24rem;
+    }
+  }
+  &__content {
+  }
+  &__list {
+    &-card {
+      border-bottom: 1px solid $fontColor;
+    }
+  }
+}

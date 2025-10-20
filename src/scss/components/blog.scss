@@ -1,0 +1,33 @@
+.blog {
+  padding: 24rem 0 400rem;
+  @media (max-width: $lg) {
+    padding-bottom: 140rem;
+  }
+  @media (max-width: $sm) {
+    padding-top: 0;
+    padding-bottom: 80rem;
+  }
+  &__container {
+  }
+  &__row {
+    margin-bottom: -48rem;
+    @media (max-width: $lg) {
+      margin-bottom: -24rem;
+    }
+  }
+  &__col {
+    margin-bottom: 48rem;
+    @media (max-width: $lg) {
+      max-width: 50%;
+      margin-bottom: 24rem;
+      flex-basis: 50%;
+    }
+    @media (max-width: $sm) {
+      max-width: 100%;
+      flex-basis: 100%;
+    }
+  }
+  &__card {
+    height: 100%;
+  }
+}

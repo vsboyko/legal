@@ -1,0 +1,111 @@
+.contacts-layout {
+  padding: 24rem 0 910rem;
+  position: relative;
+  overflow: hidden;
+  @media (max-width: $lg) {
+    padding-bottom: 140rem;
+  }
+  @media (max-width: $sm) {
+    padding-bottom: 80rem;
+  }
+  &__container {
+  }
+  &__title {
+    margin: 0 0 48rem;
+    text-transform: uppercase;
+    @media (max-width: $sm) {
+      margin-bottom: 24rem;
+    }
+  }
+  &__list {
+    max-width: 410rem;
+    margin: 0 0 48rem;
+    @media (max-width: $sm) {
+      max-width: 100%;
+    }
+  }
+  &__card {
+    display: flex;
+    align-items: flex-start;
+    font-size: var(--fs-3);
+    line-height: 1.16666666667;
+    font-family: $textFamily;
+    &:not(:last-child) {
+      margin-bottom: 20rem;
+      @media (max-width: $sm) {
+        margin-bottom: 20rem;
+      }
+    }
+    &-icon {
+      width: 24rem;
+      height: 24rem;
+      margin-right: 12rem;
+      flex: 0 0 24rem;
+      @media (max-width: $sm) {
+        width: 16rem;
+        height: 16rem;
+        flex-basis: 16rem;
+      }
+    }
+    &-text {
+      margin: -4rem 0 0;
+      @media (max-width: $lg) {
+        margin-top: -3rem;
+      }
+      a {
+        transition: $transition;
+        transition-property: color;
+        &:hover {
+          text-decoration: none;
+          @media (min-width: $lg-mf) {
+            color: $accentColor;
+          }
+        }
+      }
+    }
+  }
+  &__description {
+    margin-bottom: 76rem;
+    @media (max-width: $sm) {
+      margin-bottom: 32rem;
+    }
+    strong,
+    b {
+      font-weight: 600;
+    }
+  }
+  &__row {
+    margin-bottom: -48rem;
+    @media (max-width: $lg) {
+      margin-bottom: -32rem;
+    }
+    @media (max-width: $sm) {
+      margin-bottom: -16rem;
+    }
+  }
+  &__col {
+    margin-bottom: 48rem;
+    @media (max-width: $lg) {
+      max-width: 100%;
+      margin-bottom: 32rem;
+      flex-basis: 100%;
+    }
+    @media (max-width: $sm) {
+      margin-bottom: 16rem;
+    }
+  }
+  &__sphere {
+    width: 1842rem;
+    margin: 400rem 0 0 500rem;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+    animation: 80s spin linear infinite reverse;
+    opacity: .08;
+    z-index: -1;
+    @media (max-width: $lg) {
+      width: 1000rem;
+    }
+  }
+}

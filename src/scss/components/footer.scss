@@ -1,0 +1,116 @@
+.footer {
+  background: $blackColor;
+  padding: 112rem 0 96rem;
+  color: $whiteColor;
+  position: relative;
+  @media (max-width: $lg) {
+    padding: 60rem 0;
+    text-align: center;
+  }
+  @media (max-width: $sm) {
+    padding: 48rem 0 108rem;
+    text-align: left;
+  }
+  &__container {
+    position: relative;
+    z-index: 2;
+  }
+  &__row {
+    justify-content: space-between;
+    @media (max-width: $lg) {
+      row-gap: 64rem;
+    }
+  }
+  &__col {
+    max-width: 33.33%;
+    @media (max-width: $lg) {
+      max-width: 100%;
+      flex-basis: 100%;
+    }
+    &--header {
+    }
+    &--nav {
+    }
+    &--social {
+    }
+  }
+  &__header {
+    max-width: 370rem;
+    @media (max-width: $lg) {
+      margin: 0 auto;
+    }
+  }
+  &__logo {
+    margin: 0 0 24rem;
+    @media (max-width: $sm) {
+      font-size: 44.7rem;
+    }
+  }
+  &__appeal {
+    margin: 0 0 48rem;
+  }
+  &__btn-to-up {
+    margin-top: auto;
+    padding-right: 26rem;
+    padding-left: 26rem;
+    @media (max-width: $sm) {
+      width: 100%;
+    }
+  }
+  &__title {
+    margin: 0 0 24rem;
+    text-transform: uppercase;
+    @media (max-width: $lg) {
+      font-size: var(--fs-2);
+    }
+    @media (max-width: $sm) {
+      font-size: var(--fs-1);
+    }
+  }
+  &__nav {
+    text-transform: uppercase;
+    &-list {
+      margin: 0;
+      padding: 0;
+      list-style-type: none;
+    }
+    &-item {
+      margin: 0;
+      padding: 0;
+      &:not(:last-child) {
+        margin-bottom: 22rem;
+      }
+    }
+    &-link {
+      @extend %area-click;
+      transition: $transition;
+      transition-property: color;
+      &:hover {
+        text-decoration: none;
+        @media (min-width: $lg-mf) {
+          color: $accentColor;
+        }
+      }
+    }
+  }
+  &__sc {
+    margin: 24rem 0 48rem;
+    display: inline-flex;
+  }
+  &__subscribe {
+    max-width: 316rem;
+    @media (max-width: $lg) {
+      margin: 0 auto;
+    }
+    @media (max-width: $sm) {
+      max-width: 100%;
+    }
+    &-input {
+      width: 100%;
+      margin: 0 0 24rem;
+    }
+    &-btn {
+      width: 100%;
+    }
+  }
+}

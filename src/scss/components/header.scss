@@ -1,0 +1,109 @@
+.header {
+  position: relative;
+  z-index: 1000;
+  &__container {
+  }
+  &__inner {
+    min-height: var(--header-height);
+    padding: 24rem 0;
+    display: flex;
+    justify-content: space-between;
+    @media (max-width: $lg) {
+      background: $bgSite;
+      margin: 0 var(--gap-container-);
+      padding: 12rem var(--gap-container);
+      align-items: center;
+    }
+  }
+  &__logo {
+    flex-shrink: 0;
+  }
+  &__main {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    @media (max-width: $md) {
+      justify-content: center;
+    }
+  }
+  &__contacts {
+    background: rgba($accentColor, .24);
+    padding: 4rem 8rem;
+    display: flex;
+    font-family: $textFamily;
+    line-height: 1;
+    border-radius: $radiusXs;
+    @media (max-width: $lg) {
+      display: none;
+    }
+    &-item {
+      display: flex;
+      align-items: center;
+      &:not(:last-child) {
+        margin-right: 16rem;
+      }
+      &-icon {
+        width: 20rem;
+        height: 20rem;
+        margin-right: 12rem;
+        flex: 0 0 20rem;
+      }
+      &-text {
+        a {
+          transition: $transition;
+          transition-property: color;
+          &:hover {
+            text-decoration: none;
+            @media (min-width: $lg-mf) {
+              color: $accentColor;
+            }
+          }
+        }
+      }
+    }
+  }
+  &__dropdown {
+    @media (max-width: $lg) {
+      background: $whiteColor;
+      width: 100%;
+      height: 100vh;
+      padding: 140rem 0;
+      position: absolute;
+      top: 0;
+      left: 0;
+      overflow-x: hidden;
+      overflow-y: auto;
+      transition: $transition;
+      transition-property: transform, opacity, visibility;
+      z-index: -1;
+    }
+    &:not(.is-show) {
+      @media (max-width: $lg) {
+        transform: translate(100vw, 0);
+        pointer-events: none;
+        opacity: 0;
+        visibility: hidden;
+      }
+    }
+  }
+  &__nav {
+  }
+  &__btn-toggle {
+    @extend %area-click, %btn-reset;
+    width: 24rem;
+    height: 24rem;
+    margin-left: auto;
+    flex-shrink: 0;
+    position: relative;
+    &:not(.is-active) .u-icon:nth-child(2),
+    &.is-active .u-icon:nth-child(1) {
+      display: none;
+    }
+    .u-icon {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  }
+}
